@@ -4,9 +4,13 @@
 > 🎓 Part of the free, open-source **AI Career Curriculum** ecosystem — [Infrastructure](https://github.com/ai-infra-curriculum) · [ML Engineering](https://github.com/ml-engineering-curriculum) · [AI Engineering](https://github.com/ai-engineering-curriculum) · [Governance](https://github.com/ai-governance-curriculum) · [Startup](https://github.com/ai-startup-curriculum) · [Workforce](https://github.com/ai-workforce-curriculum).
 <!-- /aicg:site-banner -->
 
-CV Engineer is a recurring, employer-recognized title across AVs (Tesla, Zoox), robotics (Figure), AR/VR (Meta Reality Labs, Snap, Apple, Niantic), defense/geospatial (Anduril, Planet, CACI), medical (Intuitive Surgical), and retail/securit
+CV Engineer is a recurring, employer-recognized title across AVs (Tesla, Zoox, Waymo, Aurora, PlusAI, Applied Intuition), robotics (Figure, 1X, Agility, Skydio, Boston Dynamics), AR/VR/XR (Meta Reality Labs, Snap AR, Apple Vision Products Group, Niantic, Magic Leap), defense/geospatial (Anduril, Shield AI, Planet, Maxar, Capella, Palantir Mission, CACI), medical imaging (Intuitive Surgical, Verily, Paige, PathAI, Viz.ai, Tempus), and industrial / retail / security CV (Standard AI, Trigo, Verkada, Motorola Solutions Avigilon, Cognex).
 
-> **Status**: scaffolded by `aicg org bootstrap-role`. The curriculum is not authored yet. Run `aicg org research` and `aicg org daily` to drive the autonomous fill-in loop.
+This track is the **staff-altitude deep CV specialist (level 40)** in the ML Engineering family — architecting the perception stack across camera / LiDAR / radar / RGBD / multi-view pipelines, owning the deep-CV backbone + detection / segmentation / tracking / 3D / VLM / generative-vision choice at production rigour, model compression + edge deployment, portfolio-scope CV data engineering and evaluation, perception for autonomous systems with alignment to ISO 26262 / ISO 21448 / UNECE R157, and staff-scope CV program leadership.
+
+**Planned scope:** 12 modules + 3 projects, 346 hours. See [`CURRICULUM.md`](CURRICULUM.md) for the module plan, [`PREREQUISITES.md`](PREREQUISITES.md) for inherited depth, and [`JOB_REQUIREMENTS.md`](JOB_REQUIREMENTS.md) for the requirement catalog.
+
+> **Status**: curriculum packet scaffolded 2026-12-01. Module content will be authored by the autonomous fill-in loop over subsequent `aicg org daily` cycles. Live-posting evidence is deferred — see [`JOB_REQUIREMENTS.md`](JOB_REQUIREMENTS.md) `Status`.
 
 ## Layout
 

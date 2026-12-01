@@ -1,0 +1,36 @@
+# mod-112-staff-scope-cv-program-leadership: Staff-Scope CV Program Leadership and Communication
+
+**Estimated effort:** 12 hours.
+
+## Learning objectives
+
+- Own the CV roadmap at multi-team scope — pick what the organisation builds vs. adopts across CV platforms ([labelling](https://labelstud.io/) / [synthetic data](https://developer.nvidia.com/isaac-sim) / [experiment tracking](https://wandb.ai/) / [model registry](https://mlflow.org/) / [inference serving](https://github.com/triton-inference-server/server) / [monitoring](https://phoenix.arize.com/)), and defend the call for 12–18 months forward.
+- Keep [CVPR](https://cvpr.thecvf.com/) / [ICCV](https://iccv.thecvf.com/) / [ECCV](https://eccv.ecva.net/) / [NeurIPS](https://neurips.cc/) / [ICLR](https://iclr.cc/) currency as a staff-altitude obligation — run a monthly paper-reading cadence for the CV org, maintain a "what moved this quarter" changelog, and translate paper selections into roadmap moves.
+- Brief cross-audience — product (what the model can and cannot do), infra (capacity / latency / cost projections), safety / risk (model-card + residual-risk per release), regulator (vertical evidence packages from [mod-110](../mod-110-perception-for-autonomous-systems/) and [mod-111](../mod-111-cv-verticals-medical-geospatial-industrial/)), executive (quarterly rollup) — with templates that survive audit.
+- Own the portfolio-scope CV model-risk register — which production CV models are live, what their inherent / residual risk is, when they are next reviewed — using [Weights & Biases](https://wandb.ai/) / [MLflow](https://mlflow.org/) / [Arize Phoenix](https://phoenix.arize.com/) / [Fiddler](https://www.fiddler.ai/) / [Evidently](https://www.evidentlyai.com/) as the working toolset and the risk contract with [`ai-risk-engineer`](../../../ai-risk-engineer-learning/) (peer, level 25) and [`ai-infra-security`](../../../ai-infra-security-learning/) (level 35).
+- Mentor L25–L30 CV engineers — set the technical bar, run design reviews, author the CV-engineer promotion rubric for the organisation.
+- Cite the boundary up to [`principal-ml-engineer`](../../../principal-ml-engineer-learning/) (level 50) on org- and industry-wide direction and board-level framing; cite the boundary sideways to [`staff-ml-engineer`](../../../staff-ml-engineer-learning/) (peer, level 40) on the domain-agnostic staff-ML program and to [`ai-infra-team-lead`](../../../ai-infra-team-lead-learning/) (peer, level 40) on the engineering-manager path.
+
+## Chapters
+
+1. [The staff-scope CV program leadership mandate](./01-staff-cv-program-leadership-mandate.md) — where the role sits on the level ladder (L50 up, L40 sideways, L30 and below), what the five load-bearing responsibilities are, the four load-bearing ideas (artefacts over meetings; translator across five audiences; build-vs-adopt as the platform-layer frame; risk as cumulative at the portfolio), the five shipping artefacts the module produces.
+2. [The CV roadmap at multi-team scope — build-vs-adopt across the CV platform stack](./02-cv-roadmap-and-build-vs-adopt.md) — the two-by-two decision frame (core × table-stakes); the six platform layers (labelling / synthetic data / experiment tracking / model registry / inference serving / monitoring) in depth; the 12–18-month horizon; the roadmap-row shape.
+3. [Research currency — CVPR / ICCV / ECCV / NeurIPS / ICLR as a monthly cadence](./03-paper-reading-cadence-and-currency.md) — the five venues + arXiv cs.CV as the real publication channel; the monthly reading-group operating template; the triage rubric that reads at staff altitude without drowning; the quarterly "what moved" changelog; the roadmap-input loop that turns reading into decisions.
+4. [Cross-audience briefing — product, infra, safety / risk, regulator, executive](./04-cross-audience-briefing.md) — the source-of-truth hub + five derived briefings; audience-specific templates (capability inventory + roadmap for product; capacity + dependency for infra; residual-risk memo for safety / risk; evidence-package index for regulator; single-page quarterly rollup for executive); the boundary callouts per audience.
+5. [The portfolio-scope CV model-risk register](./05-portfolio-cv-risk-register.md) — the schema (identity / deployment / risk / monitoring / cadence / portfolio-correlation / audit-trail fields); the working toolset (W&B / MLflow / Arize Phoenix / Fiddler / Evidently) and what each supplies; the handoff contracts with [`ai-risk-engineer`](../../../ai-risk-engineer-learning/) and [`ai-infra-security`](../../../ai-infra-security-learning/); the operating cadence (weekly / monthly / quarterly / annual).
+6. [Mentorship of L25–L30 CV engineers and the CV-engineer promotion rubric](./06-mentorship-and-promotion-rubric.md) — the technical-bar stance (IC lane, not shadow management); design-review discipline (one-pager template + reviewing lens); the per-level rubric (L20 → L40 across five dimensions); calibration + growth-plan artefacts; the clean handoff to [`ai-infra-team-lead`](../../../ai-infra-team-lead-learning/).
+
+## Structure
+
+- `01-…md` … `06-…md`: lecture chapters (above).
+- `exercises/`: per-exercise prompts for the five shipping artefacts (roadmap; paper-reading cadence; cross-audience briefing pack; portfolio risk register; promotion rubric).
+- `resources.md`: external references + curated reading list.
+
+## Position in the curriculum
+
+- **Upstream**: every module 101–111 supplies the technical craft the program-leadership artefacts sit on top of. Load-bearing links:
+  - [mod-101](../mod-101-cv-role-and-perception-stack-architecture/) sets the paper-reading cadence that chapter 03 operationalises.
+  - [mod-107 chapter 06](../mod-107-cv-data-engineering-and-synthetic-data/) + [mod-108 chapter 08](../mod-108-cv-evaluation-robustness-and-safety/) supply the Model Card / Dataset Card / risk-register-entry format the portfolio-scope register (chapter 05) composes.
+  - [mod-110 chapter 08](../mod-110-perception-for-autonomous-systems/) + [mod-111 chapter 03](../mod-111-cv-verticals-medical-geospatial-industrial/) + [mod-111 chapter 07](../mod-111-cv-verticals-medical-geospatial-industrial/) supply the regulator-facing evidence packages chapter 04 inherits.
+- **Downstream**: [project-103 (end-to-end vertical perception system)](../../projects/project-103-end-to-end-vertical-perception-system/) composes this module's artefacts (roadmap framing, briefing pack, portfolio risk-register entry, mentorship note) with a vertical-specific perception system end-to-end.
+- **Peer handoffs**: board-level + industry-wide direction → [`principal-ml-engineer`](../../../principal-ml-engineer-learning/) (level 50); engineering-manager work → [`ai-infra-team-lead`](../../../ai-infra-team-lead-learning/) (peer, level 40); generalist staff-ML program → [`staff-ml-engineer`](../../../staff-ml-engineer-learning/) (peer, level 40); org-wide AI risk register → [`ai-risk-engineer`](../../../ai-risk-engineer-learning/) (peer, level 25); platform-scale ML/AI security → [`ai-infra-security`](../../../ai-infra-security-learning/) (level 35); governance / compliance program → [`ai-governance-analyst`](../../../ai-governance-analyst-learning/) (peer, level 15).
